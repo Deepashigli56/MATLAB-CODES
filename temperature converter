@@ -1,0 +1,15 @@
+celcius = 0 :10 :100;
+fahrenheit = celcius * 9/5 + 32;
+
+for 1=1 : length(celcius){
+ fprintf = ("%6d ,%10.1f", celcius(i),fahrenheit(i));
+}
+end
+
+disp('Celcius' , 'Fahrenheit');
+plot(celcius, fahrenheit , '-o','LineWidth' , 1.5);
+
+xlabel("Celcius");
+ylabel("Farenheit");
+title("Temperature Conversion");
+grid on;
